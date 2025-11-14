@@ -1,0 +1,301 @@
+id,customer_id,order_date,status,shipping_address,city,state,country
+1,200,2025-05-31T13:50:53,cancelled,9097 Jennifer Grove,Houseshire,MN,USA
+2,28,2025-10-19T13:50:53,cancelled,97519 Nixon Common,Lake Jessica,PR,USA
+3,148,2024-10-26T13:50:53,delivered,8189 John Roads Apt. 894,West Amandatown,NJ,USA
+4,184,2025-07-24T13:50:53,pending,795 Gomez Union Suite 420,Jessicashire,KS,USA
+5,177,2025-03-11T13:50:53,shipped,792 Diana Highway,West Toddberg,NY,USA
+6,198,2025-01-10T13:50:53,delivered,4294 Hodge Bridge,New Gregshire,WA,USA
+7,154,2025-07-14T13:50:53,delivered,752 Patton Freeway,Whitehaven,VI,USA
+8,145,2025-10-03T13:50:53,shipped,1292 Mullins Loop,Youngmouth,VA,USA
+9,110,2025-04-12T13:50:53,pending,95041 Gary Locks,Turnerside,IN,USA
+10,166,2024-11-30T13:50:53,pending,674 Alyssa Mews Apt. 476,Suzanneton,CT,USA
+11,108,2024-07-01T13:50:53,shipped,9454 Lang Glens Suite 739,New Matthew,UT,USA
+12,93,2025-02-12T13:50:53,delivered,8001 Robert Pine,Lake Seanbury,VA,USA
+13,112,2025-05-18T13:50:53,delivered,3009 Brian Ranch Apt. 911,Port Cassandrafurt,TN,USA
+14,167,2025-07-30T13:50:53,delivered,24471 Livingston Harbor,Schwartzmouth,KS,USA
+15,138,2024-07-07T13:50:53,delivered,40665 Jonathan Via,Gregoryland,NM,USA
+16,188,2025-09-17T13:50:53,shipped,627 Douglas Trafficway,Robinsonville,PW,USA
+17,63,2025-09-30T13:50:53,shipped,410 Chad Stream Suite 707,Lake Danielle,AZ,USA
+18,116,2025-06-22T13:50:53,delivered,2569 Zachary Trail Suite 766,New Jeremiahfurt,UT,USA
+19,146,2024-10-22T13:50:53,shipped,98554 Brown Rue Apt. 585,Port Steveport,SD,USA
+20,127,2024-12-17T13:50:53,shipped,80634 Mosley Roads,Tommouth,WA,USA
+21,55,2024-11-16T13:50:53,delivered,03093 Price Turnpike,Victormouth,AK,USA
+22,88,2025-02-01T13:50:53,delivered,0506 Jason Shoal,Bentleyside,FL,USA
+23,180,2025-02-05T13:50:53,delivered,02707 John Run,North Gerald,AR,USA
+24,133,2025-09-28T13:50:53,pending,79291 Danny Ranch Apt. 136,Lisafurt,MD,USA
+25,185,2024-11-09T13:50:53,delivered,982 Copeland Underpass,Port Brandon,HI,USA
+26,195,2025-03-13T13:50:53,delivered,14262 Tran Mill Apt. 902,Port Melaniefurt,WI,USA
+27,166,2024-06-30T13:50:53,delivered,71002 Jasmine Ramp,Robertfort,UT,USA
+28,5,2025-08-11T13:50:53,shipped,24876 Sharon Ridge,New Hectorfort,RI,USA
+29,104,2025-03-10T13:50:53,shipped,456 Angela Fields,New Tiffanystad,VI,USA
+30,149,2025-11-04T13:50:53,delivered,3403 Laura Spur,Jimenezburgh,TN,USA
+31,136,2024-11-27T13:50:53,delivered,54364 Jensen Trace,Williamston,ND,USA
+32,191,2025-08-27T13:50:53,delivered,07811 Jennifer Ramp,Robertmouth,IN,USA
+33,117,2025-02-17T13:50:53,shipped,3136 Nicholas Forges,South Brendaton,FM,USA
+34,60,2025-07-14T13:50:53,delivered,39726 Taylor Stravenue Apt. 543,Davidshire,AR,USA
+35,81,2025-07-15T13:50:53,delivered,17762 Robinson Hill Apt. 929,North Robert,NC,USA
+36,196,2025-07-10T13:50:53,shipped,97740 Fitzgerald Gateway Apt. 569,New Sophia,PW,USA
+37,190,2024-07-07T13:50:53,shipped,0078 Ronald Lock,Pachecoville,NV,USA
+38,151,2025-07-21T13:50:53,delivered,18063 Michael Garden Apt. 074,Lake Stephen,OK,USA
+39,26,2025-04-30T13:50:53,shipped,7262 Sims Squares,Port Courtneyfurt,MH,USA
+40,93,2025-05-15T13:50:53,shipped,046 Wolfe Ridge Apt. 195,New Sierrastad,FM,USA
+41,182,2025-07-08T13:50:53,shipped,65790 Richardson Rue,New Jennaborough,DC,USA
+42,14,2025-10-14T13:50:53,delivered,81793 Luke Grove Suite 401,Michaelfort,NY,USA
+43,33,2025-06-05T13:50:53,shipped,8847 Marsh Square,East Patriciamouth,CO,USA
+44,4,2025-02-07T13:50:53,delivered,2411 Joshua Square,South Edward,IL,USA
+45,113,2024-12-01T13:50:53,shipped,6827 Fisher Street,West Jaimetown,VI,USA
+46,14,2025-10-14T13:50:53,cancelled,569 Rios Turnpike,Toddhaven,MP,USA
+47,123,2025-07-21T13:50:53,delivered,4924 Kristina Forks Suite 540,West Justin,GA,USA
+48,103,2024-12-27T13:50:53,pending,842 Mary Square,East John,AZ,USA
+49,162,2025-11-12T13:50:53,shipped,274 Lopez Points Apt. 552,Shaneburgh,ND,USA
+50,145,2025-01-07T13:50:53,pending,06727 Moore Streets Suite 474,Port Annette,PW,USA
+51,64,2025-07-16T13:50:53,delivered,1702 Kyle Locks Apt. 751,Brianborough,OR,USA
+52,107,2025-04-13T13:50:53,delivered,3018 Rhodes Corners,Leemouth,PA,USA
+53,98,2024-08-10T13:50:53,cancelled,562 Wood Landing,West Michaelport,NV,USA
+54,77,2024-11-17T13:50:53,shipped,76742 Chandler Mall,Port Brenda,CO,USA
+55,159,2025-09-14T13:50:53,delivered,47851 Davis Lodge,Robertside,NH,USA
+56,190,2025-08-05T13:50:53,cancelled,26487 Mackenzie Hollow,Troymouth,IN,USA
+57,54,2025-08-27T13:50:53,shipped,24471 Butler Overpass,North David,KY,USA
+58,21,2025-10-19T13:50:53,shipped,95979 Oneill Road Suite 158,Port Jordanshire,AR,USA
+59,142,2025-08-30T13:50:53,shipped,7252 Joseph Manor,Brandonport,NC,USA
+60,105,2025-02-14T13:50:53,delivered,321 Amy Well,Margaretport,KY,USA
+61,121,2025-01-20T13:50:53,pending,89520 April Landing Suite 652,East Ericbury,MP,USA
+62,74,2025-01-29T13:50:53,delivered,988 Robert Club,Port Davidtown,NJ,USA
+63,117,2025-09-03T13:50:53,delivered,5279 Jackson Hollow Apt. 132,Lake Jeremy,DC,USA
+64,68,2025-04-26T13:50:53,delivered,16110 Todd Canyon,North Antonio,TN,USA
+65,140,2025-03-29T13:50:53,delivered,1401 Contreras Throughway,Port Davidborough,OR,USA
+66,69,2025-08-04T13:50:53,pending,50124 Bell Walk,New Ashley,CT,USA
+67,43,2025-01-04T13:50:53,delivered,334 Rachel Plain,Lake Coreyborough,PW,USA
+68,146,2025-01-23T13:50:53,delivered,9271 Mary Light Suite 383,Rodriguezmouth,DE,USA
+69,120,2025-01-07T13:50:53,delivered,82754 Christopher Park Apt. 647,Gloriamouth,IN,USA
+70,70,2024-10-22T13:50:53,delivered,6317 White Spring Suite 167,North Douglasfurt,UT,USA
+71,113,2025-08-24T13:50:53,delivered,215 Matthew Ranch,Martinezchester,VA,USA
+72,111,2024-12-19T13:50:53,delivered,9946 Alvarez Rapids Suite 784,Port Shawn,DE,USA
+73,7,2025-08-13T13:50:53,shipped,7320 Joan Village Apt. 702,Jacobsmouth,FL,USA
+74,173,2025-10-24T13:50:53,cancelled,911 Sparks Flats Suite 778,Amyside,ND,USA
+75,173,2025-04-26T13:50:53,delivered,61675 Ramos Camp,East Angelaport,FM,USA
+76,196,2025-07-10T13:50:53,delivered,6246 Gallagher Port,Kellerside,OK,USA
+77,167,2025-07-30T13:50:53,cancelled,8280 Baker Ramp Suite 954,Bryanshire,AZ,USA
+78,47,2024-08-25T13:50:53,delivered,5905 Davis Key,Robertton,TN,USA
+79,126,2025-08-13T13:50:53,delivered,34911 Wilson Extension,New Markmouth,TN,USA
+80,105,2025-02-14T13:50:53,shipped,864 Heather Radial Apt. 569,Morrisville,AS,USA
+81,27,2025-06-03T13:50:53,shipped,35785 Christina Lakes Suite 371,West Joseph,ME,USA
+82,178,2024-06-25T13:50:53,shipped,91919 Nelson Port Suite 635,Lake Madisonhaven,AS,USA
+83,103,2025-10-08T13:50:53,delivered,8536 King Passage Suite 820,New Victor,TN,USA
+84,81,2025-03-01T13:50:53,shipped,8969 Alexa Lakes Suite 232,Meganchester,MD,USA
+85,198,2024-09-27T13:50:53,delivered,364 Lucas Glens,South John,FL,USA
+86,1,2024-07-29T13:50:53,delivered,34778 Henderson Camp,East Joseph,AK,USA
+87,49,2025-10-02T13:50:53,delivered,8207 Brian Corner Suite 941,Mosleyland,MO,USA
+88,194,2025-09-06T13:50:53,delivered,19818 Crawford Course,New David,AS,USA
+89,195,2025-09-23T13:50:53,shipped,9636 Drew Extensions Apt. 476,Michelleton,NM,USA
+90,141,2025-09-11T13:50:53,cancelled,158 Wells Gateway Suite 257,Loritown,SD,USA
+91,113,2024-10-06T13:50:53,shipped,034 Parker Squares,Rebeccaville,ND,USA
+92,162,2025-11-12T13:50:53,delivered,6064 Davis View,West Jason,FM,USA
+93,80,2025-10-31T13:50:53,delivered,5604 Madeline Overpass,Mclaughlinmouth,VT,USA
+94,24,2025-03-29T13:50:53,cancelled,24815 Guzman Via Suite 700,Lake Scott,SD,USA
+95,30,2024-07-30T13:50:53,cancelled,63459 Daniel Gateway,Port Brooke,MT,USA
+96,166,2025-06-10T13:50:53,delivered,7242 Marsh Flat Apt. 652,Waltershire,IN,USA
+97,184,2025-07-24T13:50:53,delivered,89317 Jose Walk,North Richard,NE,USA
+98,70,2024-10-22T13:50:53,delivered,15291 Jennifer Mews Suite 713,East Sophia,GU,USA
+99,121,2025-03-10T13:50:53,delivered,7626 Carol View Suite 362,Sparkstown,LA,USA
+100,38,2025-06-09T13:50:53,shipped,97359 Miller Mountains Apt. 563,Ericksonview,CA,USA
+101,154,2025-02-15T13:50:53,delivered,005 Thomas Knoll,North Jonfurt,ME,USA
+102,35,2025-09-04T13:50:53,shipped,528 Beverly Green Apt. 875,Andersonmouth,VT,USA
+103,107,2025-04-13T13:50:53,cancelled,41502 Savage Village Suite 564,Chloeview,NC,USA
+104,130,2025-02-14T13:50:53,delivered,2572 Brown Drive Apt. 320,Greenmouth,NE,USA
+105,73,2025-01-13T13:50:53,delivered,0758 Ellis Creek,North Michael,IL,USA
+106,149,2025-11-04T13:50:53,delivered,28499 Brandy Avenue Apt. 613,Rhodesmouth,AK,USA
+107,115,2024-08-03T13:50:53,shipped,165 Mary Drives Apt. 177,Fullerview,PA,USA
+108,142,2024-10-24T13:50:53,delivered,0975 Jason Causeway,Marcuston,WA,USA
+109,83,2025-05-05T13:50:53,cancelled,961 Scott Garden,Davisborough,GA,USA
+110,62,2025-09-05T13:50:53,shipped,4214 Owen Street Suite 925,Port Michaelborough,NM,USA
+111,199,2024-09-20T13:50:53,pending,7499 Davis Manors Suite 926,Davishaven,MA,USA
+112,191,2025-08-27T13:50:53,delivered,327 Kelly Mews Apt. 742,Lake Rebecca,MP,USA
+113,98,2024-10-15T13:50:53,cancelled,649 Andrea Cape,New Rogerville,NH,USA
+114,167,2025-07-30T13:50:53,delivered,4918 Daniel Shore Suite 226,North Robertport,MD,USA
+115,10,2025-07-08T13:50:53,delivered,794 Levy Well Apt. 321,Monicaville,NE,USA
+116,152,2024-12-10T13:50:53,delivered,61027 Holt Ways,Turnerstad,UT,USA
+117,113,2025-08-04T13:50:53,delivered,1220 Daniel Brook Apt. 037,Lake John,MP,USA
+118,117,2025-10-30T13:50:53,delivered,47276 Darren Drives,Maynardfort,AK,USA
+119,105,2025-06-09T13:50:53,pending,334 Williams Branch Apt. 667,Benjaminfurt,NM,USA
+120,68,2025-03-22T13:50:53,delivered,08069 Tran Grove Suite 717,Shanechester,AK,USA
+121,102,2025-10-14T13:50:53,delivered,3757 William Radial,Sandramouth,DC,USA
+122,173,2025-04-26T13:50:53,cancelled,665 Marsh Vista Apt. 934,Lake Timothyburgh,ID,USA
+123,161,2024-08-08T13:50:53,delivered,716 Torres Fords,North Michaelview,MI,USA
+124,10,2025-09-05T13:50:53,shipped,80156 Christina Crest,South Jonathan,MA,USA
+125,176,2025-06-03T13:50:53,cancelled,84289 Jasmine Mill Suite 119,Port Annahaven,CT,USA
+126,192,2025-08-20T13:50:53,delivered,135 Jessica Station,Gillfort,VA,USA
+127,26,2025-08-04T13:50:53,delivered,55213 Montes Trafficway,East Maryfort,MA,USA
+128,178,2025-01-12T13:50:53,cancelled,214 Espinoza Mall Suite 328,Cobbberg,AS,USA
+129,12,2024-12-17T13:50:53,delivered,6785 Scott Trail Apt. 811,Leroyburgh,NE,USA
+130,76,2024-11-12T13:50:53,delivered,0290 Barnes Springs,Jennifermouth,PW,USA
+131,38,2025-06-09T13:50:53,delivered,48926 Schneider Plains Suite 563,Christopherside,MA,USA
+132,145,2025-05-14T13:50:53,shipped,288 Lewis Pass Suite 852,North Pamelaside,OR,USA
+133,21,2025-10-19T13:50:53,delivered,46810 Green Parkways Suite 101,Evanstown,NH,USA
+134,62,2025-09-05T13:50:53,cancelled,99893 Evans Shores Apt. 683,West Zacharyborough,GU,USA
+135,37,2025-03-22T13:50:53,delivered,1266 Christopher Manors Apt. 737,West Ericafurt,OR,USA
+136,66,2025-01-23T13:50:53,shipped,9767 Dennis Mall Apt. 282,Dawsonberg,VT,USA
+137,3,2025-10-21T13:50:53,cancelled,377 Julie Points,Sandraville,PA,USA
+138,174,2025-06-12T13:50:53,pending,15940 David Inlet Suite 447,Port Douglasshire,MT,USA
+139,89,2025-03-10T13:50:53,delivered,4327 David Keys,Port Bradleyfort,OK,USA
+140,109,2025-03-03T13:50:53,delivered,756 Davenport Village Apt. 287,Contrerasberg,VI,USA
+141,78,2025-04-25T13:50:53,cancelled,99663 Morgan Cape Suite 412,New Crystalport,OH,USA
+142,124,2025-07-28T13:50:53,shipped,813 Susan Pike,Port Thomas,MH,USA
+143,147,2025-03-03T13:50:53,delivered,82043 Maria Villages,Millerside,PA,USA
+144,180,2025-01-16T13:50:53,pending,9070 Kim Mall Apt. 856,Christopherville,ND,USA
+145,169,2025-01-14T13:50:53,shipped,2241 Kristopher Lodge,North Christina,MD,USA
+146,145,2025-09-25T13:50:53,cancelled,04615 Robert Islands,Nicholasville,AR,USA
+147,191,2025-08-27T13:50:53,delivered,99378 Avery Grove,West Stevenchester,CA,USA
+148,74,2025-03-24T13:50:53,delivered,63048 John Point Apt. 496,Millerhaven,IL,USA
+149,91,2025-04-04T13:50:53,delivered,8238 Ali Point,Williamsmouth,MP,USA
+150,159,2025-03-03T13:50:53,delivered,200 Nelson Glen Suite 539,Brandonside,OK,USA
+151,185,2025-06-27T13:50:53,delivered,1612 Johns Fords,Nicolemouth,SC,USA
+152,161,2025-10-05T13:50:53,shipped,743 Peterson Mount Suite 020,Smithtown,TX,USA
+153,113,2025-10-11T13:50:53,delivered,8768 Kristin Run,New Anthonymouth,TX,USA
+154,188,2025-09-17T13:50:53,pending,6956 Mary Valleys,North Stevenborough,NV,USA
+155,76,2024-12-15T13:50:53,delivered,04531 Stokes Forges,South Tammy,AZ,USA
+156,45,2025-04-23T13:50:53,shipped,9303 Rodriguez Harbors Suite 283,North Brianna,WA,USA
+157,139,2024-11-05T13:50:53,delivered,49384 Melanie Brooks,Erinmouth,AL,USA
+158,70,2025-05-30T13:50:53,shipped,056 Hill Springs Suite 758,Lake Jeffreyview,PW,USA
+159,124,2025-01-16T13:50:53,delivered,750 Lee Common Apt. 361,East Frank,ME,USA
+160,87,2025-07-20T13:50:53,delivered,107 Morton Ramp,Marybury,CT,USA
+161,20,2025-06-23T13:50:53,delivered,50583 Kimberly River Suite 179,North Territon,MS,USA
+162,58,2024-10-04T13:50:53,cancelled,120 Brown Ridge Suite 110,West Melissafurt,CT,USA
+163,143,2024-11-05T13:50:53,pending,99076 Pope River Apt. 507,Brianaville,CT,USA
+164,102,2025-10-31T13:50:53,shipped,193 Dana Glens,Robertmouth,HI,USA
+165,32,2025-11-09T13:50:53,delivered,00249 Palmer Run,Larryside,WI,USA
+166,192,2025-08-20T13:50:53,delivered,74954 Cordova Path,North John,GU,USA
+167,164,2024-10-30T13:50:53,shipped,5333 Matthew Shores,Nealmouth,PA,USA
+168,60,2024-07-20T13:50:53,pending,959 Barnes Estates Apt. 707,North Danielle,UT,USA
+169,144,2024-12-14T13:50:53,cancelled,9337 Aguirre Lane,South Jack,AL,USA
+170,57,2025-09-11T13:50:53,delivered,15081 Kelly Fields Suite 003,West Grant,FM,USA
+171,119,2025-03-08T13:50:53,delivered,258 Gregory Brooks Apt. 410,South Diana,FM,USA
+172,30,2025-06-24T13:50:53,pending,3473 Pacheco Shore,New Tiffany,RI,USA
+173,10,2025-01-07T13:50:53,cancelled,112 Laura Fields Suite 559,Rowlandbury,PW,USA
+174,30,2025-08-07T13:50:53,shipped,938 Clarke Islands,North Crystal,KY,USA
+175,138,2025-06-29T13:50:53,delivered,973 Kristen Turnpike,East Williamhaven,MN,USA
+176,95,2024-09-11T13:50:53,delivered,725 Fox Orchard Suite 749,Littleshire,SD,USA
+177,187,2025-06-09T13:50:53,delivered,33736 Kevin Lane,Port Neil,OH,USA
+178,168,2025-08-05T13:50:53,delivered,14785 Brandy Mountain,Ronaldmouth,NE,USA
+179,158,2025-01-19T13:50:53,cancelled,7546 Hayden Fort Suite 151,Meganhaven,ND,USA
+180,72,2025-10-12T13:50:53,delivered,3111 Johnson Flats,Jamesmouth,KS,USA
+181,56,2025-01-19T13:50:53,delivered,439 Yesenia Terrace Suite 044,Kristafurt,MO,USA
+182,61,2025-05-03T13:50:53,pending,8263 Jennifer Fords,Hallshire,WY,USA
+183,176,2025-06-03T13:50:53,delivered,751 Singleton Meadow Suite 377,West Donberg,ME,USA
+184,166,2024-11-12T13:50:53,pending,5536 Jennings Lodge,Marktown,OK,USA
+185,71,2025-05-04T13:50:53,cancelled,25999 Baird Ford,Brownfurt,ID,USA
+186,117,2025-08-13T13:50:53,delivered,59741 Damon Plaza Apt. 097,East Jamesfurt,LA,USA
+187,165,2025-10-24T13:50:53,pending,48170 Stone Extension,Michelechester,MO,USA
+188,86,2025-03-10T13:50:53,cancelled,28671 Friedman Way,East Monica,ME,USA
+189,145,2025-04-18T13:50:53,pending,729 Matthews Parkway Suite 430,South Caleb,MO,USA
+190,196,2025-07-10T13:50:53,delivered,597 Ford Canyon,West Debbiemouth,MI,USA
+191,60,2024-12-13T13:50:53,delivered,9263 Rachel Street Suite 762,South Hollyton,IA,USA
+192,153,2025-11-12T13:50:53,shipped,8413 Jenkins Track,West Charlesville,NY,USA
+193,38,2025-07-04T13:50:53,delivered,7243 Steven Cliffs Suite 656,South Benjamin,KS,USA
+194,45,2025-07-25T13:50:53,delivered,257 Murray Corner,Lake Stephanie,DC,USA
+195,7,2025-07-03T13:50:53,pending,2209 Gregory Crossing Suite 210,Ericstad,HI,USA
+196,61,2025-05-03T13:50:53,pending,083 Horton Villages,South Hannahmouth,AR,USA
+197,68,2025-09-22T13:50:53,shipped,63353 Christopher Manor,North Matthewborough,TX,USA
+198,108,2024-05-25T13:50:53,shipped,12206 Lisa Islands,New Jamie,ND,USA
+199,17,2025-04-06T13:50:53,delivered,1331 Morris Bridge Suite 506,South Jeffrey,TN,USA
+200,93,2025-02-12T13:50:53,delivered,950 Nicole Loop Suite 971,West Susan,PA,USA
+201,116,2025-06-22T13:50:53,shipped,625 Cynthia Spurs Suite 715,New Rhondamouth,MS,USA
+202,158,2025-10-01T13:50:53,delivered,903 Christina Crossing,Joelchester,WV,USA
+203,169,2025-01-14T13:50:53,shipped,102 Jimenez Flats,South James,AZ,USA
+204,165,2025-10-14T13:50:53,pending,975 Joshua Row,New Latoyachester,SD,USA
+205,123,2024-09-29T13:50:53,delivered,35533 Rebecca Shores Apt. 396,Isaiahtown,CA,USA
+206,28,2025-04-04T13:50:53,delivered,30232 Glenn Plaza Apt. 381,Hardyport,GA,USA
+207,114,2025-08-31T13:50:53,delivered,62934 Ray Roads,West Michelle,NJ,USA
+208,83,2025-06-16T13:50:53,pending,6627 Henderson Ridge,Wolffort,AK,USA
+209,71,2025-02-04T13:50:53,delivered,1498 Angela Extensions Suite 674,Campbellside,PA,USA
+210,153,2025-01-17T13:50:53,delivered,52732 Adam Wall Suite 766,Wallerstad,MS,USA
+211,155,2024-08-31T13:50:53,pending,9160 Paul Port Apt. 364,Williamfort,SC,USA
+212,180,2025-07-20T13:50:53,delivered,066 John Bypass Suite 024,Blackburnberg,KS,USA
+213,167,2025-07-30T13:50:53,delivered,920 Kelli Row,Sandersshire,MH,USA
+214,59,2024-11-10T13:50:53,shipped,362 King Hollow,Willischester,WV,USA
+215,117,2025-02-17T13:50:53,delivered,95243 Hale Avenue,Port Travis,CT,USA
+216,25,2024-12-29T13:50:53,delivered,686 Quinn Extension,West Jacob,DC,USA
+217,171,2025-02-26T13:50:53,delivered,2817 Jacob Circle,Port Katherine,KS,USA
+218,40,2024-12-06T13:50:53,pending,9121 Miller Crossing Suite 150,South Todd,WV,USA
+219,22,2025-08-11T13:50:53,delivered,04090 Jason Turnpike,South Carrieview,NM,USA
+220,191,2025-08-27T13:50:53,delivered,9655 Key Viaduct Apt. 566,West Morganville,AL,USA
+221,143,2025-09-14T13:50:53,delivered,620 Misty Harbors Apt. 579,Robertsonborough,AL,USA
+222,144,2024-12-12T13:50:53,delivered,50573 Ross Ridge Apt. 567,Lake Paulborough,VT,USA
+223,106,2025-09-09T13:50:53,delivered,980 Tyler Corners,Marisaside,VI,USA
+224,193,2024-09-07T13:50:53,delivered,71783 Jason Terrace Apt. 160,West Raven,WI,USA
+225,185,2025-09-23T13:50:53,cancelled,47128 Davis Square Suite 399,Lake Matthewfurt,SD,USA
+226,154,2025-02-15T13:50:53,delivered,34141 Christopher Streets Apt. 195,Port Lawrence,MS,USA
+227,148,2024-06-13T13:50:53,shipped,0983 Whitney Island,Laurenberg,NC,USA
+228,169,2025-01-14T13:50:53,shipped,60875 Lisa Hill,South Erin,FL,USA
+229,28,2025-04-04T13:50:53,delivered,09548 Joshua Vista Suite 374,Brownmouth,FL,USA
+230,95,2025-07-20T13:50:53,delivered,302 Luna Hills,North Amy,MA,USA
+231,147,2025-03-28T13:50:53,delivered,756 Jones Stream Suite 438,Davismouth,WV,USA
+232,144,2025-10-19T13:50:53,delivered,472 Scott Orchard,Phyllisborough,IL,USA
+233,169,2025-02-14T13:50:53,pending,059 Erika Walks,South Stephanie,NE,USA
+234,70,2025-01-02T13:50:53,cancelled,15720 Tina Run,Brittneyberg,SC,USA
+235,90,2025-11-08T13:50:53,shipped,01367 Watts Extensions Suite 176,Cynthiamouth,MN,USA
+236,37,2025-02-04T13:50:53,pending,11178 Andrew Ports,Hillville,WY,USA
+237,190,2025-10-14T13:50:53,pending,7649 Cory Circles,South Lisa,AK,USA
+238,136,2025-04-08T13:50:53,delivered,887 April Prairie Apt. 312,North Angela,AS,USA
+239,117,2025-02-17T13:50:53,shipped,02932 Anna Vista Apt. 118,Michaelside,GA,USA
+240,80,2025-02-15T13:50:53,delivered,034 Sophia Path Suite 872,Nealhaven,PW,USA
+241,146,2025-08-20T13:50:53,delivered,883 Elaine Cape Apt. 032,Melissaborough,DC,USA
+242,40,2025-06-06T13:50:53,delivered,542 Jones Glens,Patrickburgh,MO,USA
+243,13,2025-08-23T13:50:53,shipped,46283 Crystal Grove Apt. 598,South Lorraine,MD,USA
+244,170,2024-09-06T13:50:53,delivered,0931 Martinez Creek Suite 151,Reginaview,FL,USA
+245,114,2024-09-16T13:50:53,shipped,0163 Lynn Tunnel,East Alishaport,OR,USA
+246,194,2025-09-06T13:50:53,shipped,85948 Lawson Causeway Apt. 562,Lindaside,OH,USA
+247,111,2025-07-24T13:50:53,shipped,9240 Diane Divide Suite 940,Jasminebury,TX,USA
+248,174,2025-06-12T13:50:53,delivered,727 Lindsey Parkway Suite 468,West Cynthia,CO,USA
+249,79,2025-09-29T13:50:53,shipped,5111 Shirley Expressway Apt. 148,Stokestown,NE,USA
+250,154,2025-09-19T13:50:53,pending,7881 Smith Field,Lake Ronaldside,WA,USA
+251,78,2025-04-15T13:50:53,delivered,89097 Emily Track Apt. 215,New Michael,AR,USA
+252,196,2025-07-10T13:50:53,shipped,6251 Sloan Gateway Apt. 447,Josephtown,WA,USA
+253,31,2025-11-07T13:50:53,delivered,48079 Brown Avenue Suite 545,North Michaelburgh,MO,USA
+254,111,2025-05-19T13:50:53,shipped,16731 Robert Oval Apt. 243,Fosterport,MN,USA
+255,137,2025-06-05T13:50:53,delivered,84177 Donald Summit Suite 053,East Justinberg,MO,USA
+256,172,2024-11-17T13:50:53,pending,502 Stacy Shores Suite 167,Marshberg,MD,USA
+257,190,2025-10-02T13:50:53,delivered,621 Laura Crossroad Apt. 580,North Erika,MA,USA
+258,118,2025-08-27T13:50:53,delivered,067 Campbell Corner Suite 392,East Juan,DE,USA
+259,148,2024-09-01T13:50:53,delivered,363 Mccarthy Valleys Apt. 892,Port Brittany,SC,USA
+260,182,2024-09-13T13:50:53,shipped,12604 Sarah Meadow,New Jameston,MS,USA
+261,104,2025-10-24T13:50:53,cancelled,433 Simmons Circle Suite 041,Michaelstad,VT,USA
+262,44,2025-08-08T13:50:53,delivered,50200 Donna Islands Apt. 474,South Jackfort,MN,USA
+263,93,2025-08-16T13:50:53,delivered,1108 Mark Streets Suite 989,Johnview,IL,USA
+264,28,2025-04-04T13:50:53,delivered,12910 James Mission Apt. 189,Kevinfort,WV,USA
+265,103,2024-12-27T13:50:53,pending,202 Robert Station,Patriciaside,MI,USA
+266,80,2025-02-15T13:50:53,shipped,1617 Mills Parkway Apt. 294,West Brandon,OK,USA
+267,200,2025-05-26T13:50:53,pending,367 Gabriel Terrace,Hartfurt,MO,USA
+268,163,2025-07-21T13:50:53,delivered,20293 Natasha Turnpike Suite 884,Melissaport,VT,USA
+269,50,2024-11-22T13:50:53,delivered,123 Amanda Highway Apt. 242,Morganton,SD,USA
+270,166,2025-06-16T13:50:53,shipped,81059 Nguyen Squares,Jenniferchester,MH,USA
+271,38,2025-06-09T13:50:53,shipped,0053 Thompson Brook Apt. 649,Port Scott,MD,USA
+272,155,2025-06-11T13:50:53,delivered,96273 Richardson Neck Apt. 727,Port Michelle,ID,USA
+273,168,2025-08-29T13:50:53,shipped,240 Martin Fall Suite 931,North Ronald,NH,USA
+274,198,2024-06-27T13:50:53,delivered,82091 Cruz Creek Apt. 023,West Douglastown,WY,USA
+275,145,2024-08-12T13:50:53,delivered,85132 Malone Mills,West Martin,FL,USA
+276,145,2024-12-19T13:50:53,delivered,84810 Curtis Hill,New Oliviachester,FL,USA
+277,161,2024-12-26T13:50:53,shipped,03662 Rios Fork,Mcdanielville,NM,USA
+278,18,2025-03-22T13:50:53,delivered,31451 Wilson Corner,New Edwardchester,NC,USA
+279,78,2025-04-15T13:50:53,delivered,262 Weber Heights Suite 147,Sarahland,WY,USA
+280,91,2024-07-30T13:50:53,pending,25267 Briggs Creek,Moyerview,FL,USA
+281,119,2025-03-08T13:50:53,pending,2265 Snyder Orchard,Guzmanmouth,DC,USA
+282,95,2025-01-25T13:50:53,pending,6878 Patel View,South Christopher,VT,USA
+283,24,2024-06-13T13:50:53,delivered,931 Michael Ford Apt. 587,North Brian,MI,USA
+284,149,2025-11-04T13:50:53,delivered,47286 Jason Fork Apt. 212,Quinnchester,MN,USA
+285,147,2025-05-06T13:50:53,shipped,191 Monroe Ways,North Dylan,FL,USA
+286,122,2025-02-19T13:50:53,shipped,10962 Terry Dam,Theodoremouth,NV,USA
+287,16,2025-08-12T13:50:53,shipped,1200 Wesley Branch,Wallmouth,OH,USA
+288,88,2025-08-20T13:50:53,delivered,843 Huynh Groves Apt. 862,South Christine,IN,USA
+289,45,2025-10-05T13:50:53,shipped,89177 Delgado Lodge Suite 205,Leeville,CT,USA
+290,113,2024-10-06T13:50:53,delivered,9503 Martin Coves,East Carlaport,ID,USA
+291,157,2025-07-24T13:50:53,delivered,034 Tiffany Port,New Valeriefort,AZ,USA
+292,73,2024-10-14T13:50:53,delivered,1405 Benjamin Parkway,West Karen,VA,USA
+293,87,2025-09-22T13:50:53,delivered,15681 Andrew Underpass Suite 790,Evanmouth,CO,USA
+294,166,2024-12-07T13:50:53,pending,332 Victoria Parkway,Sethberg,MA,USA
+295,25,2024-10-15T13:50:53,shipped,9606 Jason Ridge Apt. 297,Port Alexisport,OH,USA
+296,186,2025-06-14T13:50:53,shipped,1752 Martin Harbors,Michaelland,HI,USA
+297,150,2025-06-23T13:50:53,cancelled,7472 Teresa Oval Apt. 546,Vincentberg,NV,USA
+298,80,2025-02-15T13:50:53,shipped,955 Evelyn Parkways Suite 409,Lake Krystalside,AL,USA
+299,182,2025-08-20T13:50:53,shipped,46296 Jeffrey Well,Caldwellstad,NH,USA
+300,97,2025-04-05T13:50:53,delivered,871 Henry Coves Suite 636,Calebmouth,PA,USA
