@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-commerce Data System (Synthetic)
 
 This project generates realistic synthetic e-commerce data, loads it into a SQLite database, and provides a sample SQL join query for analytics and demos.
@@ -72,3 +73,6 @@ git push -u origin main
 ## Notes
 - The generator uses weighted distributions for payment methods/statuses to improve realism.
 - All joins assume one payment per order as generated.
+=======
+# Ecom
+>>>>>>> 4f1354a3690c5938f7f1a5b8d2d74ba2d981e86d
